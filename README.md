@@ -5,9 +5,13 @@
 - Example: `radar/1399BOG/2026/11/20261107/1399BOG-20261107-233419-PPIVol-0230.nc.gz`
 
 ## Requirements
+
 ```bash
 pip install arm-pyart boto3 numpy xarray
+```
 
+## Py-ART Read & Extraction Example
+```python
 import gzip
 import os
 import tempfile
